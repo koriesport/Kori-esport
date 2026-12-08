@@ -1,0 +1,84 @@
+
+content:
+  - name: players
+    label: Jugadores
+    type: file
+    path: data/players.json
+    list: true
+    fields:
+      - name: name
+        label: Nombre del jugador
+        type: string
+      - name: nickname
+        label: Nickname
+        type: string
+      - name: game
+        label: Videojuego
+        type: string
+      - name: role
+        label: Rol
+        type: string
+      - name: active
+        label: Activo
+        type: boolean
+
+  - name: news
+    label: Noticias
+    type: file
+    path: data/news.json
+    list: true
+    fields:
+      - name: title
+        label: Título
+        type: string
+      - name: date
+        label: Fecha
+        type: date
+      - name: summary
+        label: Resumen
+        type: text
+      - name: body
+        label: Contenido
+        type: rich-text
+
+  - name: tournaments
+    label: Torneos
+    type: file
+    path: data/tournaments.json
+    list: true
+    fields:
+      - name: name
+        label: Nombre del torneo
+        type: string
+      - name: game
+        label: Videojuego
+        type: string
+      - name: date
+        label: Fecha
+        type: date
+      - name: status
+        label: Estado
+        type: string
+      - name: result
+        label: Resultado
+        type: text
+
+  - name: sponsors
+    label: Patrocinadores
+    type: file
+    path: data/sponsors.json
+    list: true
+    fields:
+      - name: name
+        label: Nombre
+        type: string
+      - name: description
+        label: Descripción
+        type: text
+      - name: website
+        label: Página web
+        type: string
+
+settings:
+  content:
+    merge: true
