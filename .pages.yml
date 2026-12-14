@@ -1,4 +1,8 @@
 
+media:
+  input: public/uploads
+  output: /uploads
+
 content:
   - name: players
     label: Jugadores
