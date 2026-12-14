@@ -9,6 +9,9 @@ content:
       - name: name
         label: Nombre del jugador
         type: string
+      - name: photo
+        label: Fotografía del jugador
+        type: image
       - name: nickname
         label: Nickname
         type: string
